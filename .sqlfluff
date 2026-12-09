@@ -1,0 +1,14 @@
+[sqlfluff]
+dialect = duckdb
+max_line_length = 120
+# ST06 wants plain columns before expressions; the views read better grouped by meaning.
+# RF06: the raw workbook headers are quoted on purpose, one of them has spaces.
+# AM04: clean_accounts extends stg_accounts with s.*, which is the point of the view.
+# CP03: CAST sits next to lower-case scalar functions; mixed case here is deliberate.
+exclude_rules = ST06, RF06, AM04, CP03
+
+[sqlfluff:indentation]
+tab_space_size = 4
+
+[sqlfluff:rules:capitalisation.keywords]
+capitalisation_policy = upper
