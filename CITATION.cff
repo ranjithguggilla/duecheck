@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use duecheck in research or teaching, please cite this repository."
+title: "duecheck"
+abstract: >-
+  A reproducible credit-risk baseline for card account reviews, with a DuckDB data pipeline,
+  data contract, model comparison, calibration, cost analysis, segment checks, and monitoring.
+authors:
+  - family-names: Guggilla
+    given-names: Ranjith
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/ranjithguggilla/duecheck"
